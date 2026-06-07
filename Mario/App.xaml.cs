@@ -10,4 +10,3 @@ namespace Mario;
 public partial class App : Application
 {
 }
-
